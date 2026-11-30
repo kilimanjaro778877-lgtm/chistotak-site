@@ -6,7 +6,15 @@
     <atom:link href="https://chisto-tak.com.ua/feed.xml" rel="self" type="application/rss+xml" />
     <description>Поради з прибирання й догляду за домом від клінінгової компанії ЧистоТак (Київ, Львів).</description>
     <language>uk</language>
-    <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Голки від ялинки на підлозі й килимі: як прибрати і не поколотись</title>
+      <link>https://chisto-tak.com.ua/blog/golky-vid-yalynky-prybyrannia.html</link>
+      <guid isPermaLink="true">https://chisto-tak.com.ua/blog/golky-vid-yalynky-prybyrannia.html</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+      <category>Лайфхаки</category>
+      <description>Голки встромляються в килим, забивають пилосос і колють ноги ще тижнями після свят. Пояснюємо, чому так відбувається і як прибрати ялинкові голки правильно.</description>
+    </item>
     <item>
       <title>Прибирання новобудови перед заселенням: скільки коштує і з чого починати</title>
       <link>https://chisto-tak.com.ua/blog/prybyrannia-novobudovy-pered-zaselennyam.html</link>
@@ -158,14 +166,6 @@
       <pubDate>Wed, 04 Nov 2026 09:00:00 +0000</pubDate>
       <category>Послуги</category>
       <description>Будинок рахується не так, як квартира: більше кімнат, кілька санвузлів, інший масштаб. Як формується ціна і що насправді входить у роботу.</description>
-    </item>
-    <item>
-      <title>Прибирання під час відключень світла: як підтримувати чистоту без пилососа</title>
-      <link>https://chisto-tak.com.ua/blog/prybyrannia-bez-svitla.html</link>
-      <guid isPermaLink="true">https://chisto-tak.com.ua/blog/prybyrannia-bez-svitla.html</guid>
-      <pubDate>Mon, 02 Nov 2026 09:00:00 +0000</pubDate>
-      <category>Лайфхаки</category>
-      <description>Пилосос не працює, у кухні темно, а бруд не чекає графіка відключень. Що реально можна прибрати без електрики і коли простіше викликати бригаду.</description>
     </item>
   </channel>
 </rss>
